@@ -24,9 +24,10 @@ Antes de começar, você vai precisar ter instalado:
    git clone [https://github.com/hidestack/desafio-api-pedidos.git](https://github.com/hidestack/desafio-api-pedidos.git)
    cd desafio-api-pedidos
 
-```
+
 
 2. **Instale as dependências:**
+   
 ```bash
 npm install
 
@@ -77,3 +78,4 @@ A API possui os seguintes endpoints principais:
 ---
 
 Desenvolvido por **Thiago** como parte de um desafio técnico.
+
