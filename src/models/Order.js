@@ -11,6 +11,6 @@ const orderSchema = new mongoose.Schema({
     value: { type: Number, required: true },
     creationDate: { type: Date, required: true },
     items: [itemSchema]
-}, { versionKey: false }); // Remove o "__v" do MongoDB para ficar mais limpo
+}, { versionKey: false }); // Remove o "__v" do MongoDB para ficar mais clean
 
 module.exports = mongoose.model('Order', orderSchema);
